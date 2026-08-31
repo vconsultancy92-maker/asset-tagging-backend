@@ -1,7 +1,8 @@
 fastapi
 uvicorn
 sqlalchemy
-qrcode[pil]
-pandas
-openpyxl
+pydantic
 python-multipart
+openpyxl
+Pillow
+pandas
